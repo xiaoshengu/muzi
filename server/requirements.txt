@@ -1,0 +1,5 @@
+# muzi/server/requirements.txt
+fastapi
+uvicorn
+pydantic
+python-dotenv
